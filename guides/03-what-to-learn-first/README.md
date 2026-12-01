@@ -2,7 +2,7 @@
 
 Learn agents. Learn RAG. Learn prompt engineering. Learn data science first. They're all real skills, but they aren't four separate subjects. They sit on top of each other, and that changes where you should start. This guide looks at four doors into AI work: what you build behind each one, what you need first, a good first project and the Azure service it maps to. Then four questions to pick your door, and a plan for your first month. The video is in English, with YouTube's automatic dubbing in other languages (Settings → Audio track) and subtitles in French, Spanish, Japanese, Hindi, Turkish and Russian.
 
-Video: [Watch on YouTube](https://www.youtube.com/watch?v=G03VIDEO) · Notes on the website: [datalyceum.com/guides/what-to-learn-first](https://datalyceum.com/guides/what-to-learn-first/)
+Video: [Watch on YouTube](https://www.youtube.com/watch?v=XRtfWBSIGCI) · Notes on the website: [datalyceum.com/guides/what-to-learn-first](https://datalyceum.com/guides/what-to-learn-first/)
 
 ## The stack
 
