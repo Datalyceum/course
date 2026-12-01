@@ -15,7 +15,7 @@ Take the [after-lesson quiz](quiz-post.md).
 
 Bonus: draw a histogram of flipper length (in Excel: Insert → Chart → Histogram). How many humps do you see, and which species make each one?
 
-Post what you found in the [homework thread](L12THREAD).
+Post what you found in the [homework thread](https://github.com/datalyceum/course/discussions/7).
 
 ## Challenge: your own data
 
@@ -27,7 +27,7 @@ Find a number column you care about, from your work, your city or a public data 
 4. Draw a histogram and look at the shape.
 5. Split by a group, if your data has one.
 
-Are the mean and median far apart? What pulls them apart? Which one would you put in a report, and why? Post your answers in the [homework thread](L12THREAD).
+Are the mean and median far apart? What pulls them apart? Which one would you put in a report, and why? Post your answers in the [homework thread](https://github.com/datalyceum/course/discussions/7).
 
 Want to do it in code? [describe-penguins.ipynb](describe-penguins.ipynb) runs every step on the penguin file with pandas.
 
