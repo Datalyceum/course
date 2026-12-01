@@ -1,0 +1,153 @@
+---
+title: 'Lesson 1.3: Correlation and causation'
+description: 'Scatter plots, the correlation r, why correlation is not causation, Simpson''s paradox, random samples and bias, on the real penguin data.'
+sidebar:
+  label: '1.3 Correlation and causation'
+  order: 3
+head:
+  - tag: meta
+    attrs:
+      property: og:image
+      content: https://datalyceum.com/og/l13.jpg
+---
+
+import { YouTube } from '@astro-community/astro-embed-youtube';
+import LessonLinks from '../../../components/LessonLinks.astro';
+
+<YouTube id="L13VIDEO" title="Lesson 1.3: Correlation and causation" />
+
+In 2012, the doctor Franz Messerli compared two numbers for 23 countries: how much chocolate people eat, and how many Nobel prizes the country has won per person. The link was surprisingly strong, with a correlation of 0.79. Countries that eat more chocolate have more Nobel laureates. So should you eat more chocolate to win a Nobel prize? Probably not.
+
+In this lesson you'll learn how to measure when two things move together, why that doesn't mean one causes the other, and how the way data is collected can fool you, all on the penguin data from Season 0.
+
+The video is about 6 minutes, in English, with YouTube's automatic dubbing in other languages (Settings → Audio track) and subtitles in seven languages. These notes add the details: the common confusions, a closer look at the Azure tools, and a fifteen-minute exercise you can do in any spreadsheet.
+
+![Chocolate and Nobel prizes](../../../assets/l13/l13-diagram-chocolate.jpg)
+
+**First, last lesson's question.** Penguins with longer flippers tend to be heavier. Does a long flipper make a penguin heavy? Draw one dot per penguin, flipper length along the bottom and body mass up the side, and the dots climb from the bottom left to the top right. Longer flippers really do go with heavier penguins. Whether one causes the other is the rest of this lesson.
+
+![Flipper length and body mass](../../../assets/l13/l13-diagram-scatter.jpg)
+
+## Correlation
+
+![Correlation](../../../assets/l13/l13-diagram-correlation.jpg)
+
+To put a number on "move together", we use the **correlation**, often written **r**:
+
+- It runs from **-1 to +1**. +1 means the dots sit on a rising straight line, -1 on a falling one, and 0 means no straight-line pattern at all.
+- For flipper length and body mass, **r = 0.87**. That's strong. On average, each extra millimetre of flipper comes with about **50 g** of penguin.
+- r only measures **straight-line** patterns. Points on a curve can have r near 0 and still follow a clear pattern. So always draw the scatter plot first.
+
+In a spreadsheet, `CORREL` gives r for two columns.
+
+## Correlation is not causation
+
+![Correlation is not causation](../../../assets/l13/l13-diagram-causation.jpg)
+
+When two things move together, check the other explanations before you say one causes the other:
+
+1. **A hidden third factor drives both.** Bigger penguins, and bigger species like the Gentoo, have longer flippers and more weight. Rich countries can afford more chocolate and more research. A hidden factor like this is also called a **confounder**.
+2. **The arrow points the other way.** The thing you call the effect could be the cause.
+3. **Plain chance.** Compare enough pairs of things and some will line up by luck.
+
+To show a cause, you usually need an **experiment**: change one thing on purpose, at random, and watch what happens to the other. Online shops do this all the time with A/B tests, showing two versions of a page to randomly chosen visitors.
+
+## Hidden groups: Simpson's paradox
+
+![Simpson's paradox](../../../assets/l13/l13-diagram-simpson.jpg)
+
+Hidden groups can do something even stranger. Look at bill length and bill depth:
+
+| Group | Correlation |
+|---|---|
+| All penguins | -0.24 |
+| Adelie | 0.39 |
+| Chinstrap | 0.65 |
+| Gentoo | 0.64 |
+
+Across all penguins, longer bills seem to be shallower. Inside each species the pattern turns around: longer bills are deeper. The falling trend comes from mixing Gentoos, with long, shallow bills, and Adelies, with short, deep ones. This is **Simpson's paradox**, and it's why we split by group, just like in [Lesson 1.2](/season-1/lesson-1-2-averages-and-spread/).
+
+## Samples
+
+![Samples](../../../assets/l13/l13-diagram-samples.jpg)
+
+So far we've used every penguin in the file. In real life you rarely can: you measure a **sample** and hope it speaks for everyone.
+
+A **random** sample usually does a good job. We took 1,000 random samples of 30 penguins: most of the sample averages landed within 200 g of the true average of 4,202 g.
+
+A sample picked the wrong way can be badly off. Weigh only the penguins on Biscoe Island and you'd say the average penguin weighs **4,716 g**, because Biscoe is mostly Gentoos. Dream (3,713 g) and Torgersen (3,706 g) would give answers that are too low.
+
+## Bias
+
+![Bias](../../../assets/l13/l13-diagram-bias.jpg)
+
+When the way you collect data leans one way, we call it **bias**. It doesn't go away with more data: a million penguins from Biscoe still give the wrong answer.
+
+- **Survivorship bias.** During the Second World War, the statistician Abraham Wald worked on bombers that came back from missions. The planes hit in the most dangerous places mostly never returned, so the holes on the survivors show where a plane can be hit and still fly home.
+- **Bias in AI.** In 2018, the Gender Shades study tested commercial systems that guess gender from a face. Error rates were at most 0.8% for lighter-skinned men, but up to 34.7% for darker-skinned women. A model learns from its data, and data that leaves people out gives a model that works worse for them.
+
+## Before you trust a pattern
+
+![Before you trust a pattern](../../../assets/l13/l13-diagram-checklist.jpg)
+
+1. Plot it. Look at the scatter plot, not just the number.
+2. Ask what else could explain it: a hidden factor, the reverse direction, or chance.
+3. Split by group, and check that the pattern holds inside each one.
+4. Ask how the data was collected, and who's missing.
+5. If you need to know the cause, run an experiment.
+
+## Common confusions
+
+**"A strong correlation proves a cause."** It proves the two move together. The cause could be a third factor, the other direction, or chance.
+
+**"r = 0 means no relationship."** It means no straight-line relationship. A curve or two separate groups can hide behind r near 0.
+
+**"r = 0.87 means 87% of something."** r isn't a percentage. It describes how tightly the dots follow a straight line.
+
+**"More data fixes a bad sample."** Only if the extra data is collected differently. More of the same biased sample gives the same wrong answer, just more confidently.
+
+**"A pattern across everyone holds for every group."** Not always. Split by group and check, or Simpson's paradox can catch you.
+
+## A closer look at Azure
+
+![Azure](../../../assets/l13/l13-diagram-azure.jpg)
+
+You don't need to remember these yet. We open them for real in the hands-on track.
+
+- In a **Microsoft Fabric** notebook, one line of pandas, `df.corr()`, gives the correlation between every pair of number columns.
+- In **Power BI**, a scatter chart shows how two numbers relate, and the **Analytics** pane can add a trend line.
+- In **Azure Machine Learning**, the **Responsible AI dashboard** has a data analysis view that helps you spot groups that are over- or under-represented in your data, and a causal analysis component that estimates the effect of a feature on an outcome from historical data.
+
+## Try it yourself: correlations in a spreadsheet (15 minutes, no code)
+
+Download penguins.csv (link below) and open it in Excel, Google Sheets or LibreOffice Calc.
+
+1. Find the correlation between `flipper_length_mm` and `body_mass_g` with `CORREL`. Rows with an empty cell are skipped.
+2. Sort by species, or use a filter, and do the same for each species. Is the link stronger or weaker inside a species?
+3. Try `bill_length_mm` and `bill_depth_mm`, for all penguins and then for each species. What happens to the sign?
+4. Bonus: draw a scatter plot of bill length against bill depth (in Excel: Insert → Chart → Scatter).
+
+Post what you found in the homework thread, and compare with the solutions a week later.
+
+## Key terms
+
+- **Scatter plot:** a chart with one dot per row, one column along the bottom and another up the side.
+- **Correlation (r):** a number from -1 to +1 that says how strongly two columns move together in a straight line.
+- **Causation:** one thing actually making another happen.
+- **Confounder:** a hidden third factor that drives two things and makes them move together.
+- **Simpson's paradox:** a trend across everyone that turns around inside each group.
+- **Sample:** a few rows chosen to stand for everyone.
+- **Bias:** when the way the data was collected leans one way.
+- **Survivorship bias:** seeing only the cases that made it through.
+
+## Check yourself and practise
+
+<LessonLinks folder="01-data-foundations/03-correlation-and-causation" thread={L13THREAD} threadText="Post your correlations, or the pattern you found in your own data." post="L13POST" notebook="correlate-penguins.ipynb" notebookText="Every number from the lesson in pandas: correlations, Simpson's paradox and samples. Optional." data />
+
+**Question for next time:** a model says it's 90% sure that a photo shows a cat. What does 90% actually mean? That's Lesson 1.4: probability.
+
+*Data: Palmer Penguins, collected by Dr. Kristen Gorman and the Palmer Station LTER program, CC0 (Horst, Hill and Gorman, 2020). The chocolate study: F. H. Messerli, [Chocolate Consumption, Cognitive Function, and Nobel Laureates](https://www.nejm.org/doi/full/10.1056/NEJMon1211064), New England Journal of Medicine, 2012; the chart is an illustration, not his data points. Gender Shades: J. Buolamwini and T. Gebru, [Gender Shades](https://proceedings.mlr.press/v81/buolamwini18a.html), 2018. This is an independent course, not affiliated with or endorsed by Microsoft. Microsoft, Azure, Microsoft Fabric and Power BI are trademarks of the Microsoft group of companies.*
+
+---
+
+Prefer email? The same notes are on [Substack](L13POST). Questions or homework answers go in [Discussions](https://github.com/datalyceum/course/discussions).
