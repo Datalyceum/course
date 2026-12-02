@@ -37,4 +37,4 @@ A model says it's 90% sure that a photo shows a cat. What does 90% actually mean
 
 ---
 
-Done, or stuck? Solutions come out on Monday 14 December.
+Done, or stuck? Check the [solutions](solutions.md).

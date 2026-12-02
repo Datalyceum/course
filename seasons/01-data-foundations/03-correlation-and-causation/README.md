@@ -4,7 +4,7 @@
 
 | Video | Lesson post | Quizzes | Homework | Notebook |
 |---|---|---|---|---|
-| L13VIDEO | L13POST | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions (Monday 14 December) | [correlate-penguins.ipynb](correlate-penguins.ipynb) (optional) |
+| L13VIDEO | L13POST | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · [Solutions](solutions.md) | [correlate-penguins.ipynb](correlate-penguins.ipynb) (optional) |
 
 ## What you will be able to do
 
