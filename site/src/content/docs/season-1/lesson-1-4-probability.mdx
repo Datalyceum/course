@@ -1,0 +1,166 @@
+---
+title: 'Lesson 1.4: Probability for AI'
+description: 'What a probability means, the law of large numbers, not, or and and, conditional probability, independence, and how to check whether a model''s "90% sure" can be trusted.'
+sidebar:
+  label: '1.4 Probability for AI'
+  order: 4
+head:
+  - tag: meta
+    attrs:
+      property: og:image
+      content: https://datalyceum.com/og/l14.jpg
+---
+
+import { YouTube } from '@astro-community/astro-embed-youtube';
+import LessonLinks from '../../../components/LessonLinks.astro';
+
+<YouTube id="L14VIDEO" title="Lesson 1.4: Probability for AI" />
+
+The forecast says there's a 70% chance of rain. You take an umbrella, and it stays dry all day. Was the forecast wrong? Not necessarily. 70% means that on days like this one, it rains about 7 times in 10, and today was one of the other 3.
+
+AI models talk the same way: a model says it's 90% sure an email is spam. In this lesson you'll learn what numbers like that mean, how to work with chances, and how to tell whether a model's confidence can be trusted, all on the penguin data.
+
+The video is about 7 minutes, in English, with YouTube's automatic dubbing in other languages (Settings → Audio track) and subtitles in seven languages. These notes add the details: the common confusions, a closer look at the Azure tools, and a fifteen-minute exercise you can do in any spreadsheet.
+
+![Seventy percent chance of rain](../../../assets/l14/l14-diagram-rain.jpg)
+
+**First, last lesson's question.** A model says it's 90% sure that a photo shows a cat. What does 90% mean? It should mean that among all the times the model says 90%, it's right about 9 times in 10. By the end of this lesson you'll know how to check that.
+
+## What a probability is
+
+![What a probability is](../../../assets/l14/l14-diagram-probability.jpg)
+
+A **probability** is a number from 0 to 1 that says how likely something is. 0 means it never happens, 1 means it always does. We often write it as a percentage, so 0.7 is 70%.
+
+When every outcome is equally likely, you can **count**. Pick one of the 344 penguins at random:
+
+| Species | Penguins | Chance |
+|---|---|---|
+| Adelie | 152 | 152 / 344 = 44% |
+| Gentoo | 124 | 124 / 344 = 36% |
+| Chinstrap | 68 | 68 / 344 = 20% |
+
+Together they make 100%, because the penguin has to be one of the three.
+
+## The long run
+
+![The long run](../../../assets/l14/l14-diagram-long-run.jpg)
+
+What does "half the time" really mean? During the Second World War, the mathematician John Kerrich was interned in Denmark. With a fellow prisoner, he tossed a coin 10,000 times. In short runs, the share of heads jumped around. Over the whole run it settled close to one half: **5,067 heads, 50.7%**.
+
+That's the **law of large numbers**: a probability is the share you get in the long run. Short runs are noisy, so don't trust a handful of results. Ten tosses of a fair coin give 7 or more heads about 17% of the time.
+
+## Not, or, and
+
+![Not, or, and](../../../assets/l14/l14-diagram-rules.jpg)
+
+- **Not:** P(not A) = 1 - P(A). The chance a penguin is not a Gentoo is 1 - 0.36 = 0.64.
+- **Or:** if A and B can't both happen, P(A or B) = P(A) + P(B). Adelie or Chinstrap: 44% + 20% = 64%, the same answer.
+- **And:** count the cases where both are true. Gentoo and living on Biscoe: all 124 Gentoos live on Biscoe, so 124 / 344 = 36%.
+
+## Given that: conditional probability
+
+![Conditional probability](../../../assets/l14/l14-diagram-conditional.jpg)
+
+You're on Biscoe and you spot a penguin. What's the chance it's a Gentoo? Now you only count Biscoe's penguins: 124 of its 168 are Gentoos, so **P(Gentoo | Biscoe) = 74%**. The bar `|` means "given".
+
+Turn it around. Given that a penguin is a Gentoo, what's the chance it lives on Biscoe? All 124 Gentoos do, so **P(Biscoe | Gentoo) = 100%**.
+
+74% and 100%: **the order matters.** Mixing them up is the mistake behind the mammogram story in [Picture #5](/pictures/05-why-a-positive-test-can-mislead/): a 90% chance of a positive test given cancer is not a 90% chance of cancer given a positive test.
+
+## Independent or not
+
+![Independent or not](../../../assets/l14/l14-diagram-independent.jpg)
+
+Two things are **independent** when knowing one doesn't change the chance of the other. 168 of the 333 penguins with a known sex are male, about 50%, and inside each species it's still about half: Adelie 50%, Chinstrap 50%, Gentoo 51%. Sex and species are close to independent.
+
+Species and island are not: on Torgersen every penguin is an Adelie, on Biscoe 74% are Gentoos.
+
+When two things are independent, the chance of both is the product. Two heads in a row: ½ × ½ = ¼.
+
+## How sure is the model?
+
+![How sure is the model](../../../assets/l14/l14-diagram-model.jpg)
+
+Many models give a probability for each possible answer. We trained a simple model to guess the species from bill length and bill depth. It gets 95% right on penguins it didn't train on.
+
+- Bill 39 mm long, 18.5 mm deep: Adelie **99%**.
+- Bill 45 mm long, 17 mm deep: Chinstrap **61%**, Gentoo 26%, Adelie 13%. The three always add up to 100%.
+
+The model's answer is the biggest one, and the probability says how much to trust it. A **threshold** turns that into a decision: act only when the model is at least, say, 90% sure, and send the rest to a person.
+
+## Is 90 percent really 90 percent?
+
+![Calibration](../../../assets/l14/l14-diagram-calibration.jpg)
+
+A model's probabilities are only useful if they're honest. If it says 90% on a thousand cases, it should be right on about 900 of them. A model like that is **calibrated**. To check, group the predictions by how sure the model was and count how often each group was right, on data the model hasn't seen:
+
+| The model said | Average confidence | Share right |
+|---|---|---|
+| under 70% | 58% | 57% |
+| 70% to 90% | 82% | 94% |
+| over 90% | 96% to 100% | 100% |
+
+Our penguin model is well matched where it's unsure and a little too modest between 70% and 90%. Bigger models aren't always more honest: in 2017, Chuan Guo and colleagues at Cornell showed that modern deep networks are often **overconfident**. A 110-layer network got about 69% of a picture test right, but its average confidence was much higher, while an older, smaller network's confidence matched its accuracy. Test the probabilities, not just the answers.
+
+## Before you trust a probability
+
+![Before you trust a probability](../../../assets/l14/l14-diagram-checklist.jpg)
+
+1. Probability of what, given what? Check which way round it is.
+2. Is it based on enough cases? Short runs are noisy.
+3. For a model: has its confidence been checked on data it hasn't seen?
+
+## Common confusions
+
+**"A 70% forecast that stays dry was wrong."** One day can't tell you. Over many 70% days, it should stay dry about 3 times in 10.
+
+**"After 7 heads, tails is due."** A coin has no memory. Each toss is still 50/50. The share evens out over a long run because the early tosses get swamped, not because the coin makes up for them.
+
+**"P(A | B) is the same as P(B | A)."** Usually not. P(Gentoo | Biscoe) is 74%, P(Biscoe | Gentoo) is 100%.
+
+**"You can always add chances for or."** Only when the two can't both happen. Otherwise you count the overlap twice.
+
+**"A model that's 95% accurate gives trustworthy probabilities."** Accuracy and calibration are different. A model can be right most of the time and still be overconfident or too modest.
+
+## A closer look at Azure
+
+![Azure](../../../assets/l14/l14-diagram-azure.jpg)
+
+You don't need to remember these yet. We open them for real in the hands-on track.
+
+- **Sentiment analysis in Azure AI Language** gives a confidence score between 0 and 1 for positive, neutral and negative, and the three add up to 1. The label is the highest score by default, and you can set your own thresholds.
+- **Azure OpenAI** can return the probability of each token it writes, as log probabilities, when you set `logprobs` in a chat completions request.
+- **Automated ML in Azure Machine Learning** draws a calibration curve for classification models. A calibrated model follows the diagonal: among predictions near 0.7, about 70% should be right.
+
+## Try it yourself: conditional probability in a spreadsheet (15 minutes, no code)
+
+Download penguins.csv (link below) and open it in Excel, Google Sheets or LibreOffice Calc.
+
+1. Count Dream's penguins with `COUNTIF`, and the Chinstraps on Dream with `COUNTIFS`.
+2. Work out P(Chinstrap | Dream) and P(Dream | Chinstrap). Why are they so different?
+3. Bonus: work out the share of males on each island. Is sex independent of island?
+
+Post what you found in the homework thread, and compare with the solutions when the next lesson comes out.
+
+## Key terms
+
+- **Probability:** a number from 0 to 1 that says how likely something is.
+- **Law of large numbers:** over many tries, the share settles close to the probability.
+- **Conditional probability, P(A | B):** the chance of A given that B is true.
+- **Independent:** knowing one thing doesn't change the chance of the other.
+- **Threshold:** the confidence a model needs before you act on its answer.
+- **Calibrated:** a model whose 90% is right about 90% of the time.
+- **Overconfident:** a model that's sure more often than it's right.
+
+## Check yourself and practise
+
+<LessonLinks folder="01-data-foundations/04-probability" thread={L14THREAD} threadText="Post your conditional probabilities, or your coin-toss chart." post="L14POST" notebook="probability-penguins.ipynb" notebookText="Every number from the lesson in pandas, including the model and its calibration. Optional." data />
+
+**Question for next time:** a chart can show the right numbers and still give the wrong impression. How? That's Lesson 1.5: charts that tell the truth.
+
+*Data: Palmer Penguins, collected by Dr. Kristen Gorman and the Palmer Station LTER program, CC0 (Horst, Hill and Gorman, 2020). Coin tosses: J. E. Kerrich, An Experimental Introduction to the Theory of Probability, 1946; the chart in the video is a simulated run. Calibration: C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger, [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html), ICML 2017. This is an independent course, not affiliated with or endorsed by Microsoft. Microsoft, Azure and Azure OpenAI are trademarks of the Microsoft group of companies.*
+
+---
+
+Prefer email? The same notes are on [Substack](L14POST). Questions or homework answers go in [Discussions](https://github.com/datalyceum/course/discussions).
