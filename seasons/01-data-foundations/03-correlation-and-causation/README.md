@@ -4,7 +4,11 @@
 
 | Video | Lesson post | Quizzes | Homework | Notebook |
 |---|---|---|---|---|
+<<<<<<< HEAD
 | L13VIDEO | L13POST | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · [Solutions](solutions.md) | [correlate-penguins.ipynb](correlate-penguins.ipynb) (optional) |
+=======
+| [Watch on YouTube](https://www.youtube.com/watch?v=0gqyw0XFxOU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-13-correlation-and-causation) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions (Monday 14 December) | [correlate-penguins.ipynb](correlate-penguins.ipynb) (optional) |
+>>>>>>> lesson-1-3
 
 ## What you will be able to do
 
