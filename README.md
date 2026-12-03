@@ -8,6 +8,8 @@
 
 **[Course website](https://datalyceum.com/)** · [Lessons on Substack](https://datalyceum.substack.com) · [Videos on YouTube](https://www.youtube.com/@datalyceum) · [Start here](https://datalyceum.substack.com/p/start-here) · [Discussions](https://github.com/datalyceum/course/discussions)
 
+If this course helps you, a star helps other learners find it.
+
 ## Start here
 
 1. Read the [Start here page](https://datalyceum.substack.com/p/start-here). It takes two minutes.
