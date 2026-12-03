@@ -8,10 +8,10 @@
 
 **Why it matters for AI.** When the thing you look for is rare, false alarms outnumber real cases, even with a good test. Fraud alerts, spam filters, AI-text detectors and security alerts all face the same maths. Always ask how common the real thing is. The dots show the rates the doctors were given, not real patients.
 
-- Watch the video: P05VIDEO_URL
-- Watch the one-minute Short: P05SHORT_URL
+- Watch the video: https://www.youtube.com/watch?v=ZwkZdv4cCw4
+- Watch the one-minute Short: https://www.youtube.com/shorts/xdJLICAedhU
 - Read the full page: https://datalyceum.com/pictures/05-why-a-positive-test-can-mislead/
-- Read the post on Substack: P05SUBSTACK_URL
+- Read the post on Substack: https://datalyceum.substack.com/p/learn-ai-with-pictures-5-why-a-positive
 - Go deeper: Lesson 1.4: Probability (out Monday 14 December)
 
 Sources: Gigerenzer, Gaissmaier, Kurz-Milcke, Schwartz and Woloshin, [Helping Doctors and Patients Make Sense of Health Statistics](https://doi.org/10.1111/j.1539-6053.2008.00033.x), Psychological Science in the Public Interest, 2007; Gigerenzer, [What are natural frequencies?](https://pure.mpg.de/pubman/item/item_2099208_1/component/file_2099207/GG_What_2011.pdf), BMJ, 2011.
