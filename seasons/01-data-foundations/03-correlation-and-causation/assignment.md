@@ -15,7 +15,7 @@ Take the [after-lesson quiz](quiz-post.md).
 
 Bonus: draw a scatter plot of bill length against bill depth (in Excel: Insert → Chart → Scatter). Colour the dots by species if you can.
 
-Post what you found in the [homework thread](L13THREAD).
+Post what you found in the [homework thread](https://github.com/datalyceum/course/discussions/8).
 
 ## Challenge: your own data
 
@@ -27,7 +27,7 @@ Find two columns that move together in data you care about, from your work, your
 4. How was the data collected? Who or what might be missing?
 5. What experiment would show whether one really causes the other?
 
-Post your answers in the [homework thread](L13THREAD).
+Post your answers in the [homework thread](https://github.com/datalyceum/course/discussions/8).
 
 Want to do it in code? [correlate-penguins.ipynb](correlate-penguins.ipynb) runs every step on the penguin file with pandas.
 
