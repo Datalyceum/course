@@ -37,4 +37,4 @@ Penguins with longer flippers tend to be heavier. Does a long flipper make a pen
 
 ---
 
-Done, or stuck? Solutions come out on Monday 7 December.
+Done, or stuck? Compare with the [solutions](solutions.md).
