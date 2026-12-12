@@ -17,7 +17,7 @@ You just trained a model by hand. Post your rule and your error count in the [ho
 
 ## Challenge
 
-Open [first-model.ipynb](first-model.ipynb) in GitHub Codespaces and run it. Then change `max_depth` to 1, 3 and 5, and write down the training and test scores for each. Which one would you choose, and why?
+Open [first-model.ipynb](first-model.ipynb) in GitHub Codespaces or [Google Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/00-orientation/03-how-machines-learn/first-model.ipynb) and run it. Then change `max_depth` to 1, 3 and 5, and write down the training and test scores for each. Which one would you choose, and why?
 
 ## Think about it
 

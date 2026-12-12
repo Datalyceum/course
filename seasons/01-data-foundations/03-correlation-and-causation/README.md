@@ -4,7 +4,7 @@
 
 | Video | Lesson post | Quizzes | Homework | Notebook |
 |---|---|---|---|---|
-| [Watch on YouTube](https://www.youtube.com/watch?v=0gqyw0XFxOU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-13-correlation-and-causation) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions (Monday 14 December) | [correlate-penguins.ipynb](correlate-penguins.ipynb) (optional) |
+| [Watch on YouTube](https://www.youtube.com/watch?v=0gqyw0XFxOU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-13-correlation-and-causation) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions (Monday 14 December) | [correlate-penguins.ipynb](correlate-penguins.ipynb) · [Open in Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/03-correlation-and-causation/correlate-penguins.ipynb) (optional) |
 
 ## What you will be able to do
 

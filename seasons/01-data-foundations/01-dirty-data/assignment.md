@@ -34,7 +34,7 @@ Take a dataset you care about, from your work, your city or a public data portal
 
 How many gaps, copies and outliers did you find, and what did you do with them? Post your answers in the [homework thread](https://github.com/datalyceum/course/discussions/6).
 
-Want to do it in code? [clean-penguins.ipynb](clean-penguins.ipynb) runs every step on the messy penguin file with pandas.
+Want to do it in code? [clean-penguins.ipynb](clean-penguins.ipynb) runs every step on the messy penguin file with pandas. You can also run it in [Google Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/01-dirty-data/clean-penguins.ipynb), with nothing to install.
 
 ## Think about it
 

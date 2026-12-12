@@ -29,7 +29,7 @@ Find a number column you care about, from your work, your city or a public data 
 
 Are the mean and median far apart? What pulls them apart? Which one would you put in a report, and why? Post your answers in the [homework thread](https://github.com/datalyceum/course/discussions/7).
 
-Want to do it in code? [describe-penguins.ipynb](describe-penguins.ipynb) runs every step on the penguin file with pandas.
+Want to do it in code? [describe-penguins.ipynb](describe-penguins.ipynb) runs every step on the penguin file with pandas. You can also run it in [Google Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/02-averages-and-spread/describe-penguins.ipynb), with nothing to install.
 
 ## Think about it
 

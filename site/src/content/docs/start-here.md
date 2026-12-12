@@ -34,3 +34,4 @@ The course has two tracks. First the theory, in eight seasons, where every lesso
 1. Start with [Lesson 0.1: The Map](/season-0/lesson-0-1-the-map/), even if you already know some AI.
 2. Subscribe on [Substack](https://datalyceum.substack.com) to get each new lesson by email.
 3. Star the [GitHub repository](https://github.com/datalyceum/course) to keep track of new lessons.
+4. Keep the [cheat sheets](https://github.com/datalyceum/course/tree/main/cheatsheets) next to you: one printable page per topic.
