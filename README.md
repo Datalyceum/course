@@ -8,6 +8,8 @@
 
 **[Course website](https://datalyceum.com/)** · [Lessons on Substack](https://datalyceum.substack.com) · [Videos on YouTube](https://www.youtube.com/@datalyceum) · [Start here](https://datalyceum.substack.com/p/start-here) · [Discussions](https://github.com/datalyceum/course/discussions)
 
+If this course helps you, a star helps other learners find it.
+
 ## Start here
 
 1. Read the [Start here page](https://datalyceum.substack.com/p/start-here). It takes two minutes.
@@ -25,6 +27,8 @@
 | 5. Share | Discussions | Post your homework, ask questions, help others |
 
 A new lesson comes out every week. Short videos during the week recap one idea each. Solutions to homework are added one week after each lesson, so you get a fair chance to try first.
+
+Want it on paper? The [cheat sheets](cheatsheets) put each topic on one printable page.
 
 ## Lessons
 
@@ -61,6 +65,7 @@ Short, practical guides next to the course: which tool to pick, what a word mean
 |---|---|---|
 | 1 | [Which AI model fits you?](guides/01-which-ai-model) | [Watch](https://www.youtube.com/watch?v=HaORGE6J9Rw) |
 | 2 | [Every AI term on one map](guides/02-ai-map) | [Watch](https://www.youtube.com/watch?v=oqRIsrcNSrY) |
+| 3 | [What to learn first in AI](guides/03-what-to-learn-first) | [Watch](https://www.youtube.com/watch?v=XRtfWBSIGCI) |
 
 ## The course map
 
@@ -86,6 +91,7 @@ The seasons line up with Microsoft certifications. See [exam-maps](exam-maps) fo
 Most theory lessons need no code. Some have an optional notebook for the Challenge level.
 
 - **In your browser:** click **Open in GitHub Codespaces** above. Everything is installed for you. GitHub gives personal accounts a free monthly allowance of Codespaces hours.
+- **In Google Colab:** each lesson page has an **Open in Colab** link next to its notebook. It runs with a free Google account, and the notebook downloads the penguin data by itself.
 - **On your computer:** install Python 3.12, then run `pip install -r requirements.txt` and open the notebook in VS Code or Jupyter.
 
 ## What's in this repository
@@ -94,6 +100,7 @@ Most theory lessons need no code. Some have an optional notebook for the Challen
 course/
 ├── seasons/          lessons, one folder each: notes, quizzes, homework, solutions, notebooks
 ├── pictures/         Learn AI with Pictures: one idea, one picture, free to save and share
+├── cheatsheets/      one-page cheat sheets to print: AI terms, cleaning, describing data, patterns
 ├── levels/           One Idea, Three Levels: one topic at a basic, intermediate and advanced level
 ├── labs/             the hands-on Azure track (later), plus cost and cleanup rules
 ├── data/             small open datasets used in the lessons, with their licences
