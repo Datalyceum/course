@@ -89,6 +89,7 @@ The seasons line up with Microsoft certifications. See [exam-maps](exam-maps) fo
 Most theory lessons need no code. Some have an optional notebook for the Challenge level.
 
 - **In your browser:** click **Open in GitHub Codespaces** above. Everything is installed for you. GitHub gives personal accounts a free monthly allowance of Codespaces hours.
+- **In Google Colab:** each lesson page has an **Open in Colab** link next to its notebook. It runs with a free Google account, and the notebook downloads the penguin data by itself.
 - **On your computer:** install Python 3.12, then run `pip install -r requirements.txt` and open the notebook in VS Code or Jupyter.
 
 ## What's in this repository
