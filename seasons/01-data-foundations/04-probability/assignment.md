@@ -33,7 +33,7 @@ Post what you found in the [homework thread](L14THREAD).
 
 Post your chart in the [homework thread](L14THREAD).
 
-Want to do it in code? [probability-penguins.ipynb](probability-penguins.ipynb) works out every number from the lesson with pandas, including the model and its calibration.
+Want to do it in code? [probability-penguins.ipynb](probability-penguins.ipynb) works out every number from the lesson with pandas, including the model and its calibration. You can also run it in [Google Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/04-probability/probability-penguins.ipynb), with nothing to install.
 
 ## Think about it
 

@@ -4,7 +4,7 @@
 
 | Video | Lesson post | Quizzes | Homework | Notebook |
 |---|---|---|---|---|
-| [Watch on YouTube](https://www.youtube.com/watch?v=HbSSNNPXRiU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-14-probability-for-ai) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions with the next lesson | [probability-penguins.ipynb](probability-penguins.ipynb) (optional) |
+| [Watch on YouTube](https://www.youtube.com/watch?v=HbSSNNPXRiU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-14-probability-for-ai) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions with the next lesson | [probability-penguins.ipynb](probability-penguins.ipynb) · [Open in Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/04-probability/probability-penguins.ipynb) (optional) |
 
 ## What you will be able to do
 
