@@ -4,7 +4,7 @@
 
 | Video | Lesson post | Quizzes | Homework | Notebook |
 |---|---|---|---|---|
-| [Watch on YouTube](https://www.youtube.com/watch?v=nUc_-USKENU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-02-what-is-data) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · [Solutions](solutions.md) | [explore-penguins.ipynb](explore-penguins.ipynb) (optional) |
+| [Watch on YouTube](https://www.youtube.com/watch?v=nUc_-USKENU) | [Read on Substack](https://datalyceum.substack.com/p/lesson-02-what-is-data) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · [Solutions](solutions.md) | [explore-penguins.ipynb](explore-penguins.ipynb) · [Open in Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/00-orientation/02-what-is-data/explore-penguins.ipynb) (optional) |
 
 ## What you will be able to do
 

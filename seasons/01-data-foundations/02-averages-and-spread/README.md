@@ -4,7 +4,7 @@
 
 | Video | Lesson post | Quizzes | Homework | Notebook |
 |---|---|---|---|---|
-| [Watch on YouTube](https://www.youtube.com/watch?v=gmJUXW7UPVk) | [Read on Substack](https://datalyceum.substack.com/p/lesson-12-averages-and-spread) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · Solutions (Monday 7 December) | [describe-penguins.ipynb](describe-penguins.ipynb) (optional) |
+| [Watch on YouTube](https://www.youtube.com/watch?v=gmJUXW7UPVk) | [Read on Substack](https://datalyceum.substack.com/p/lesson-12-averages-and-spread) | [Before](quiz-pre.md) · [After](quiz-post.md) | [assignment.md](assignment.md) · [Solutions](solutions.md) | [describe-penguins.ipynb](describe-penguins.ipynb) · [Open in Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/02-averages-and-spread/describe-penguins.ipynb) (optional) |
 
 ## What you will be able to do
 

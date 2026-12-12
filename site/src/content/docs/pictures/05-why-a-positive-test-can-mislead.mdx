@@ -1,0 +1,87 @@
+---
+title: 'Picture #5: Why a positive test can mislead'
+description: '160 doctors were asked what a positive mammogram means. Most said nine in ten. The best answer is one in ten. One picture on base rates and false alarms.'
+sidebar:
+  label: '#5 Why a positive test can mislead'
+  order: 5
+head:
+  - tag: meta
+    attrs:
+      property: og:image
+      content: https://datalyceum.com/og/pictures-05.jpg
+---
+
+![Why a positive test can mislead. True story, 2007: 160 gynaecologists were asked how likely it is that a woman with a positive screening mammogram has breast cancer. The most common answer was 9 in 10; the right answer is about 1 in 10. A grid of 1,000 women: 10 have cancer and 9 of them test positive; 89 of the 990 without cancer test positive too. So 9 of 98 positives are real, about 1 in 10. When the thing you look for is rare, false alarms outnumber real cases, even with a good test. AI works the same way: fraud alerts, spam filters, AI-text detectors. Always ask how common it is.](../../../assets/pictures/p05.png)
+
+[Download the full-size picture (PNG)](/pictures/learn-ai-with-pictures-05-why-a-positive-test-can-mislead.png) · [Watch on YouTube](https://www.youtube.com/watch?v=ZwkZdv4cCw4)
+
+## Watch the video
+
+In English, with YouTube's automatic dubbing and subtitles in seven languages. There's also a [one-minute Short](https://www.youtube.com/shorts/xdJLICAedhU).
+
+<div style={{ position: 'relative', aspectRatio: '16 / 9', margin: '1.25rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/ZwkZdv4cCw4"
+    title="Why a positive test is usually a false alarm: base rates explained"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: '12px' }}
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  ></iframe>
+</div>
+
+## The story
+
+In 2007, at a training session on risk, the psychologist Gerd Gigerenzer gave 160 gynaecologists a question they meet in real life. A woman has a routine mammogram, and the result is positive. She asks whether that means she has breast cancer.
+
+The doctors got three facts about the women being screened:
+
+- **1%** of them have breast cancer.
+- The test catches **90%** of the women who have it.
+- **9%** of the women who don't have it test positive anyway.
+
+Then they picked an answer: nine in ten, eight in ten, one in ten, or one in a hundred. Most chose eight or nine in ten. Only **21%** chose the best answer, **one in ten**. That's fewer than you would expect from guessing at random.
+
+## Count, don't calculate
+
+The percentages hide what's going on. Counting people shows it.
+
+- Take **1,000 women**. 1% have cancer: **10 women**. The test catches 9 of them.
+- The other **990** don't have cancer. 9% of them test positive anyway: about **89 false alarms**.
+- So there are **98 positive tests**, and only **9** of those women have cancer. That's about **one in ten**.
+
+The test isn't bad. The disease is rare, so healthy women far outnumber sick ones, and even a small false alarm rate among them adds up to more alarms than real cases. The share of the whole group that has the condition is called the **base rate**, and it's the number people forget.
+
+The good news: once Gigerenzer showed the doctors this way of counting, called natural frequencies, 87% of them could work out the answer.
+
+## What it means for AI
+
+AI models that look for rare things run into the same maths.
+
+Picture a bank with 100,000 card payments a day, where 1 in 1,000 is fraud. Its model catches 99% of the fraud and wrongly flags only 1% of honest payments. That sounds excellent. But it means 99 real frauds caught and 999 honest customers flagged, so only about 9% of the alerts are real fraud. The bank example is made up to show the maths.
+
+- **Ask how common the real thing is** before you trust an alarm. Spam filters, AI-text detectors and security alerts all depend on it.
+- **Look at precision,** the share of alarms that are real, not just accuracy.
+- **Turn percentages into people.** Start with 1,000 and count.
+
+## Try it
+
+A model flags AI-written essays. It catches 95% of them and wrongly flags 5% of essays written by students. In a class where 1 essay in 50 is AI-written, what share of flagged essays really are AI-written? Start with 1,000 essays and count.
+
+<details>
+<summary>Show the answer</summary>
+
+Of 1,000 essays, 20 are AI-written and the model flags 19 of them. Of the 980 written by students, 5% are flagged too: 49 essays. So 68 essays are flagged, and only 19 of them are AI-written. That's about 28%, so most flagged essays were written by students.
+
+</details>
+
+## Go deeper
+
+- Lesson 1.4: Probability, out on Monday 14 December, explains what a model means when it says it's 90% sure.
+- [Picture #4: Why the average can lie](/pictures/04-why-the-average-can-lie/) is about another number that looks right and misleads.
+
+*Sources: Gigerenzer, Gaissmaier, Kurz-Milcke, Schwartz and Woloshin, [Helping Doctors and Patients Make Sense of Health Statistics](https://doi.org/10.1111/j.1539-6053.2008.00033.x), Psychological Science in the Public Interest, 2007; Gigerenzer, [What are natural frequencies?](https://pure.mpg.de/pubman/item/item_2099208_1/component/file_2099207/GG_What_2011.pdf), BMJ, 2011. The dots in the picture show the rates the doctors were given, not real patients. Free to share with credit: "Datalyceum, datalyceum.com", under the [CC BY-NC-SA 4.0 licence](https://github.com/datalyceum/course/blob/main/LICENSE-CONTENT.md).*
+
+---
+
+Prefer email? This picture is also on [Substack](https://datalyceum.substack.com/p/learn-ai-with-pictures-5-why-a-positive). New pictures and lessons come out every week.

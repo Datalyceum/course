@@ -29,7 +29,7 @@ Find two columns that move together in data you care about, from your work, your
 
 Post your answers in the [homework thread](https://github.com/datalyceum/course/discussions/8).
 
-Want to do it in code? [correlate-penguins.ipynb](correlate-penguins.ipynb) runs every step on the penguin file with pandas.
+Want to do it in code? [correlate-penguins.ipynb](correlate-penguins.ipynb) runs every step on the penguin file with pandas. You can also run it in [Google Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/03-correlation-and-causation/correlate-penguins.ipynb), with nothing to install.
 
 ## Think about it
 

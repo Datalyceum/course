@@ -4,7 +4,7 @@ import { Icon } from '@astrojs/starlight/components';
 
 interface Props {
 	folder: string; // folder under seasons/, for example 00-orientation/03-how-machines-learn
-	thread: number; // Discussions thread number
+	thread: number | string; // Discussions thread number, or its full URL
 	threadText?: string;
 	post: string; // Substack post URL
 	notebook?: string; // notebook file name, if the lesson has one
@@ -17,13 +17,16 @@ interface Props {
 const { folder, thread, threadText = 'Post your answers and see what others did.', post, notebook, notebookText = 'Run it in GitHub Codespaces. Optional.', solutions = false, data = false, messy = false } = Astro.props;
 const repo = 'https://github.com/datalyceum/course/blob/main';
 const base = `${repo}/seasons/${folder}`;
+const threadHref = String(thread).startsWith('http') ? String(thread) : `https://github.com/datalyceum/course/discussions/${thread}`;
+const colab = `https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/${folder}`;
 
 const links = [
 	{ icon: 'approve-check', title: 'Quiz', text: 'Three questions, answers included.', href: `${base}/quiz-post.md` },
 	{ icon: 'pencil', title: 'Homework', text: 'Core, Stretch and Challenge. Stop at any level.', href: `${base}/assignment.md` },
 	...(solutions ? [{ icon: 'document', title: 'Solutions', text: 'Try the homework first, then compare.', href: `${base}/solutions.md` }] : []),
-	{ icon: 'comment', title: 'Homework thread', text: threadText, href: `https://github.com/datalyceum/course/discussions/${thread}` },
+	{ icon: 'comment', title: 'Homework thread', text: threadText, href: threadHref },
 	...(notebook ? [{ icon: 'laptop', title: 'Notebook', text: notebookText, href: `${base}/${notebook}` }] : []),
+	...(notebook ? [{ icon: 'rocket', title: 'Open in Colab', text: 'Run the notebook in your browser. Nothing to install.', href: `${colab}/${notebook}` }] : []),
 	...(data ? [{ icon: 'download', title: 'The penguin data', text: 'penguins.csv, 344 rows. Opens in any spreadsheet.', href: `${repo}/data/penguins/penguins.csv` }] : []),
 	...(messy ? [{ icon: 'download', title: 'The messy penguin data', text: 'penguins-messy.csv, 348 rows, problems added on purpose.', href: `${repo}/data/penguins/penguins-messy.csv` }] : []),
 	{ icon: 'substack', title: 'Read by email', text: 'The same lesson on Substack.', href: post },
