@@ -74,7 +74,7 @@ The course has two tracks. First the theory, then the hands-on track on real Azu
 | Season | Topic | Lessons | Where it lives in Azure | Status |
 |---|---|---|---|---|
 | 0 | Orientation: the big picture | 3 | Where each Azure service fits | Out now |
-| 1 | Data foundations | 6 | Microsoft Fabric, Power BI, Azure SQL Database | Out now: 1.1 |
+| 1 | Data foundations | 6 | Microsoft Fabric, Power BI, Azure SQL Database | Out now: 1.1 to 1.4 |
 | 2 | Big data | 5 | Azure Data Lake Storage, Microsoft Fabric, Azure Databricks | Coming |
 | | First look lab: Python and your first AI model call | 2 | GitHub Codespaces, Microsoft Foundry | Coming |
 | 3 | Machine learning | 7 | Azure Machine Learning | Coming |

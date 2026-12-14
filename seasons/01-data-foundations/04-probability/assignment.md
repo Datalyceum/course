@@ -22,7 +22,7 @@ Take the [after-lesson quiz](quiz-post.md).
 
 Bonus: is sex independent of island? Work out the share of males on each island, and compare it with the share of males overall.
 
-Post what you found in the [homework thread](https://github.com/datalyceum/course/discussions/categories/homework).
+Post what you found in the [homework thread](https://github.com/datalyceum/course/discussions/9).
 
 ## Challenge: the long run
 
@@ -31,7 +31,7 @@ Post what you found in the [homework thread](https://github.com/datalyceum/cours
 3. Draw a line chart of column B. How far from one half is it after 10 tosses? After 50?
 4. If you used `RAND`, copy the formulas down to row 1,000. What happens to the line?
 
-Post your chart in the [homework thread](https://github.com/datalyceum/course/discussions/categories/homework).
+Post your chart in the [homework thread](https://github.com/datalyceum/course/discussions/9).
 
 Want to do it in code? [probability-penguins.ipynb](probability-penguins.ipynb) works out every number from the lesson with pandas, including the model and its calibration. You can also run it in [Google Colab](https://colab.research.google.com/github/Datalyceum/course/blob/main/seasons/01-data-foundations/04-probability/probability-penguins.ipynb), with nothing to install.
 
